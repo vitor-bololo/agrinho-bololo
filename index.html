@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026 — Futuro Sustentável | MST</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- BARRA DE VELOCIDADE (topo fixo) -->
+    <div class="speed-bar">
+        <div class="speed-fill" id="speedFill"></div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-brand">
+            <span class="nav-icon">⚡</span>
+            <span class="brand-text">AGRINHO<span class="accent">2026</span></span>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#hero">INÍCIO</a></li>
+            <li><a href="#mst">MST</a></li>
+            <li><a href="#agricultura">AGRICULTURA</a></li>
+            <li><a href="#futuro">FUTURO</a></li>
+            <li><a href="#dados">DADOS</a></li>
+        </ul>
+        <button class="nav-toggle" id="navToggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <div class="speed-lines"></div>
+        <div class="hero-diagonal"></div>
+        <div class="hero-content">
+            <p class="hero-tag">// CONCURSO AGRINHO 2026 — PARANÁ</p>
+            <h1 class="hero-title">
+                FUTURO<br>
+                <span class="accent-green">SUSTENTÁVEL</span>
+            </h1>
+            <div class="hero-divider"></div>
+            <p class="hero-subtitle">
+                Agricultura Familiar & MST<br>
+                <span class="faded">A marcha que alimenta o Brasil</span>
+            </p>
+            <a href="#mst" class="hero-btn">
+                <span>ACELERAR</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+        </div>
+        <div class="hero-nos-badge">
+            <span class="nos-text">NOS</span>
+            <span class="nos-sub">NÚCLEO DE<br>SOBERANIA</span>
+        </div>
+    </section>
+
+    <!-- SEÇÃO MST -->
+    <section class="section section-mst" id="mst">
+        <div class="section-stripe"></div>
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">// 01 — MOVIMENTO</p>
+                <h2 class="section-title">O <span class="accent-green">MST</span></h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="grid-2">
+                <div class="card card-dark reveal">
+                    <div class="card-stripe-top"></div>
+                    <h3>O que é?</h3>
+                    <p>O <strong>Movimento dos Trabalhadores Rurais Sem Terra (MST)</strong> é o maior movimento social da América Latina. Fundado em 1984, luta pela Reforma Agrária e por um modelo de agricultura que prioriza pessoas, não lucro.</p>
+                </div>
+                <div class="card card-dark reveal" style="animation-delay: 0.15s;">
+                    <div class="card-stripe-top accent-orange"></div>
+                    <h3>Missão</h3>
+                    <p>Democratizar o acesso à terra e produzir alimentos saudáveis para a população brasileira. O MST atua em <strong>24 estados</strong> do Brasil, com cerca de <strong>1,5 milhão</strong> de pessoas assentadas.</p>
+                </div>
+            </div>
+            <div class="card card-highlight reveal" style="animation-delay: 0.3s;">
+                <div class="highlight-grid">
+                    <div class="highlight-item">
+                        <span class="highlight-number" data-target="1984">0</span>
+                        <span class="highlight-label">Ano de Fundação</span>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="highlight-number" data-target="24">0</span>
+                        <span class="highlight-label">Estados Atuantes</span>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="highlight-number" data-target="750">0</span>
+                        <span class="highlight-label">Assentamentos</span>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="highlight-number" data-target="1500000" data-suffix="">0</span>
+                        <span class="highlight-label">Pessoas Beneficiadas</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO AGRICULTURA FAMILIAR -->
+    <section class="section section-agri" id="agricultura">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">// 02 — PRODUÇÃO</p>
+                <h2 class="section-title">AGRICULTURA <span class="accent-orange">FAMILIAR</span></h2>
+                <div class="title-line orange"></div>
+            </div>
+            <div class="grid-3">
+                <div class="card card-feature reveal">
+                    <div class="feature-icon">🌾</div>
+                    <h3>Alimentação</h3>
+                    <p>Produz <strong>70% dos alimentos</strong> consumidos no Brasil, como arroz, feijão, mandioca, leite, ovos e hortaliças.</p>
+                </div>
+                <div class="card card-feature reveal" style="animation-delay: 0.15s;">
+                    <div class="feature-icon">👨‍👩‍👧‍👦</div>
+                    <h3>Emprego</h3>
+                    <p>Gera <strong>77% dos empregos</strong> no campo brasileiro, sendo a principal fonte de renda no meio rural.</p>
+                </div>
+                <div class="card card-feature reveal" style="animation-delay: 0.3s;">
+                    <div class="feature-icon">🌍</div>
+                    <h3>Sustentabilidade</h3>
+                    <p>Usa menos agrotóxicos, preserva nascentes e mata ciliar, e mantém a biodiversidade local.</p>
+                </div>
+            </div>
+            <div class="quote-box reveal">
+                <div class="quote-mark">"</div>
+                <p class="quote-text">A agricultura familiar não é apenas um modo de produzir — é um jeito de viver, de cuidar da terra e de garantir comida na mesa de milhões de brasileiros.</p>
+                <p class="quote-author">// Declaração baseada em dados do IBGE — Censo Agro 2017</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO FUTURO SUSTENTÁVEL -->
+    <section class="section section-futuro" id="futuro">
+        <div class="section-stripe right"></div>
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">// 03 — VISÃO</p>
+                <h2 class="section-title">FUTURO <span class="accent-green">SUSTENTÁVEL</span></h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="grid-2">
+                <div class="card card-dark reveal">
+                    <div class="card-stripe-top"></div>
+                    <h3>Agroecologia</h3>
+                    <p>Sistema que integra ciência, tecnologia e saberes tradicionais para produzir sem degradar o solo. O MST é pioneiro na produção de <strong>sementes crioulas</strong> e em técnicas como consórcio de culturas e compostagem.</p>
+                </div>
+                <div class="card card-dark reveal" style="animation-delay: 0.15s;">
+                    <div class="card-stripe-top accent-orange"></div>
+                    <h3>Energia Renovável</h3>
+                    <p>Assentamentos do MST já utilizam <strong>energia solar</strong> para bombear água, secar grãos e iluminar comunidades, reduzindo a dependência de fontes fósseis.</p>
+                </div>
+            </div>
+            <div class="timeline reveal">
+                <h3 class="timeline-title">LINHA DO TEMPO — MARCHA PELA SUSTENTABILIDADE</h3>
+                <div class="timeline-track">
+                    <div class="timeline-item" data-year="2004">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <strong>2004</strong>
+                            <p>Lançamento do Programa Nacional de Produção de Sementes Crioulas</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-year="2012">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <strong>2012</strong>
+                            <p>Criação de escolas do campo com currículo agroecológico</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-year="2018">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <strong>2018</strong>
+                            <p>Expansão da produção orgânica certificada nos assentamentos</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-year="2024">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <strong>2024</strong>
+                            <p>Implantação de painéis solares em 200+ assentamentos</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-year="2026">
+                        <div class="timeline-dot active"></div>
+                        <div class="timeline-content">
+                            <strong>2026</strong>
+                            <p>Meta: 50% da produção dos assentamentos com certificação orgânica</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO DADOS -->
+    <section class="section section-dados" id="dados">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">// 04 — NÚMEROS</p>
+                <h2 class="section-title">DADOS QUE <span class="accent-orange">IMPULSIONAM</span></h2>
+                <div class="title-line orange"></div>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card reveal">
+                    <span class="stat-number" data-target="70">0</span>
+                    <span class="stat-suffix">%</span>
+                    <p class="stat-label">dos alimentos no Brasil vêm da agricultura familiar</p>
+                </div>
+                <div class="stat-card reveal" style="animation-delay: 0.1s;">
+                    <span class="stat-number" data-target="77">0</span>
+                    <span class="stat-suffix">%</span>
+                    <p class="stat-label">dos empregos rurais gerados pela agricultura familiar</p>
+                </div>
+                <div class="stat-card reveal" style="animation-delay: 0.2s;">
+                    <span class="stat-number" data-target="23">0</span>
+                    <span class="stat-suffix">%</span>
+                    <p class="stat-label">do PIB agrícola brasileiro vindo da agricultura familiar</p>
+                </div>
+                <div class="stat-card reveal" style="animation-delay: 0.3s;">
+                    <span class="stat-number" data-target="4">0</span>
+                    <span class="stat-suffix">M</span>
+                    <p class="stat-label">de estabelecimentos de agricultura familiar no Brasil</p>
+                </div>
+            </div>
+            <div class="racing-stripes"></div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-diagonal"></div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="nav-icon">⚡</span>
+                    <span class="brand-text">AGRINHO<span class="accent">2026</span></span>
+                </div>
+                <p class="footer-text">
+                    Projeto desenvolvido para o Concurso Agrinho 2026 — Estado do Paraná<br>
+                    Educação Digital — 1º Ano do Ensino Médio<br>
+                    <span class="faded">Tema: Futuro Sustentável, Agricultura Familiar e o MST</span>
+                </p>
+                <div class="footer-bottom">
+                    <p>"Não existe vida sem terra, nem terra sem vida." 🏎️🌾</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
